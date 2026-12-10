@@ -1,0 +1,5 @@
+# Python 3.14+ reads .zst files with the standard library.
+# On Python 3.13 or older, zstandard is used instead.
+zstandard>=0.23; python_version < "3.14"
+streamlit>=1.40
+pandas>=2.2
