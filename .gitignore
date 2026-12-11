@@ -34,3 +34,4 @@ Thumbs.db
 .idea/workspace.xml
 .idea/shelf/
 .idea/usage.statistics.xml
+.streamlit/cache/
